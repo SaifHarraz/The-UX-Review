@@ -15,7 +15,6 @@ A bold, editorial-style blog landing page for a design-focused publication. Buil
 
 - **HTML5** — Semantic structure
 - **CSS3** — Custom properties, modular stylesheets (`library.css`, `style.css`, `media.css`, `responsive.css`)
-- **JavaScript (Vanilla)** — Navigation toggle and interactive behavior
 - **Font Awesome 7** — Icon set
 - **Google Fonts** — Exo typeface
 
